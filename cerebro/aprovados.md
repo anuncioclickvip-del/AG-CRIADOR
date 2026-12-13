@@ -21,7 +21,12 @@ Registro do que o usuário aprovou, para servir de referência às próximas cri
 _Nenhum registro ainda._
 
 ## Copies
-_Nenhum registro ainda._
+### 2026-12-13 | ag-juris | Promessa central e tom de voz
+- **Conteúdo ou arquivo:** "Encontre a lei pelo fato, planeje a peça e confira a fonte no mesmo lugar."
+- **Tom aprovado:** sóbrio e direto
+- **Onde usar:** base para anúncios, páginas, vídeos e posts do AG-Juris
+- **Por que funcionou:** não informado
+- **Resultado:** ainda sem métricas
 
 ## Páginas
 _Nenhum registro ainda._

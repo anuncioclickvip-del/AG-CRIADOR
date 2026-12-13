@@ -10,7 +10,7 @@ Agência local de criação que atende os projetos do próprio usuário: pesquis
 
 | Projeto | O que é | Público | Tom de voz |
 |---|---|---|---|
-| **AG-Juris** | IA jurídica: consultoria jurídica, análise de jurisprudência do STF e STJ, gerador de petições e minutas | Advogados | (a definir) |
+| **AG-Juris** | IA jurídica: consultoria jurídica, análise de jurisprudência do STF e STJ, gerador de petições e minutas | Advogados | Sóbrio e direto |
 | **AnuncioClickVip** | Vitrine VIP de ofertas selecionadas e veículos, com curadoria | (a definir) | (a definir) |
 | **VIP SHOP** | Shopping online para comprar e vender veículos, celulares, eletrodomésticos e outros produtos | (a definir) | (a definir) |
 | **Ofertas de afiliado** | Produtos de terceiros divulgados por comissão; cada oferta vira um projeto próprio | Definido por oferta | Definido por oferta |
